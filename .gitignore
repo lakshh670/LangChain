@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.env
+**/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large/local files
+*.exe
+*.winmd
+*.pdf
